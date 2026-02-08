@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIZWAN | GRAPHIC DESIGNER + VIDEO EDITOR</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#0f0715',
+                        purple: '#8750f7',
+                        card: '#140821',
+                        border: '#2a1454',
+                    },
+                    fontFamily: {
+                        sans: ['Sora', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #0f0715; color: white; scroll-behavior: smooth; overflow-x: hidden; }
+        .gradient-text { background: linear-gradient(90deg, #8750f7 0%, #ffffff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero-glow { box-shadow: 0 0 100px rgba(135, 80, 247, 0.4); }
+        .service-row:hover { background: linear-gradient(90deg, #2a1454 0%, #0f0715 100%); transition: 0.4s; }
+        .skill-card:hover { border-color: #8750f7; background: #2a1454; transform: translateY(-10px); transition: 0.3s; box-shadow: 0 10px 30px rgba(135, 80, 247, 0.2); }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f0715; }
+        ::-webkit-scrollbar-thumb { background: #8750f7; border-radius: 10px; }
+    </style>
+</head>
+<body class="font-sans">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed top-0 w-full z-50 bg-dark/80 backdrop-blur-md border-b border-border/50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold flex items-center gap-2">
+                <span class="w-10 h-10 bg-purple rounded-full flex items-center justify-center text-white">R</span>
+                <span class="tracking-tight">Riswanportfolio</span>
+            </div>
+            <ul class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-widest">
+                <li><a href="#services" class="hover:text-purple transition">Services</a></li>
+                <li><a href="#resume" class="hover:text-purple transition">Experience</a></li>
+                <li><a href="#skills" class="hover:text-purple transition">Skills</a></li>
+                <li><a href="#contact" class="hover:text-purple transition">Contact</a></li>
+            </ul>
+            <a href="https://wa.me/919895187348" target="_blank" class="bg-gradient-to-r from-purple to-[#4c2691] px-8 py-3 rounded-full font-bold hover:scale-105 transition shadow-lg shadow-purple/20">Let's Talk</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="pt-48 pb-20 px-6 max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+        <div id="hero-content">
+            <h4 class="text-2xl font-bold mb-4 text-purple">Hello, I'm RIZWAN</h4>
+            <h1 class="text-6xl lg:text-7xl font-extrabold gradient-text leading-tight mb-6 uppercase">GRAPHIC DESIGNER +<br>VIDEO EDITOR</h1>
+            <p class="text-gray-400 text-lg mb-10 max-w-lg leading-relaxed">
+                Transforming creative visions into high-end visual stories. Specialist in brand identity and cinematic video production based in Kerala.
+            </p>
+            <div class="flex gap-6 items-center">
+                <a href="resume.pdf.pdf" download="resume.pdf.pdf" class="bg-purple text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-purple transition flex items-center gap-2 shadow-lg shadow-purple/30">
+                    Downoad Resume <i class="fa-solid fa-download"></i>
+				</a>
+                <div class="flex gap-4">
+                    <a href="tel:+919895187348" class="w-12 h-12 border border-border rounded-full flex items-center justify-center hover:bg-purple transition text-white text-xl"><i class="fa-solid fa-phone"></i></a>
+                    <a href="https://www.instagram.com/riswa_n_z/" target="_blank" class="w-12 h-12 border border-border rounded-full flex items-center justify-center hover:bg-purple transition text-white text-xl">
+                        <i class="fa-brands fa-instagram"></i>
+					</a>
+                    <a href="https://wa.me/919895187348" class="w-12 h-12 border border-border rounded-full flex items-center justify-center hover:bg-purple transition text-white"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="relative flex justify-center">
+            <div class="w-80 h-[500px] lg:w-[480px] lg:h-[600px] rounded-[4rem] overflow-hidden border-4 border-border rotate-2 hover:rotate-0 transition-all duration-700 hero-glow bg-card">
+                <img src="rizwan-photo.jpg.jpg" alt="rizwan-photo.jpg.jpg" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="max-w-7xl mx-auto px-6 py-20 grid grid-cols-2 md:grid-cols-4 gap-12 border-t border-border/20">
+        <div class="text-center md:text-left"><h2 class="text-5xl font-extrabold mb-2 text-purple">1</h2><p class="text-gray-500 uppercase text-xs tracking-widest font-bold">Year of Experience</p></div>
+        <div class="text-center md:text-left"><h2 class="text-5xl font-extrabold mb-2 text-purple">50+</h2><p class="text-gray-500 uppercase text-xs tracking-widest font-bold">Projects Completed</p></div>
+        <div class="text-center md:text-left"><h2 class="text-5xl font-extrabold mb-2 text-purple">50K</h2><p class="text-gray-500 uppercase text-xs tracking-widest font-bold">Digital Impressions</p></div>
+        <div class="text-center md:text-left"><h2 class="text-5xl font-extrabold mb-2 text-purple">5</h2><p class="text-gray-500 uppercase text-xs tracking-widest font-bold">Partner Companies</p></div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-extrabold mb-4 gradient-text">Professional Services</h2>
+            <p class="text-gray-500 max-w-2xl mx-auto uppercase text-xs font-bold tracking-widest">Designing brands that build future</p>
+        </div>
+        <div class="divide-y divide-border/50">
+            <div class="service-row group p-10 flex flex-wrap md:flex-nowrap items-center justify-between cursor-pointer transition">
+                <div class="flex items-center gap-6">
+                    <span class="text-2xl font-bold text-purple">01</span>
+                    <h3 class="text-3xl font-bold group-hover:text-purple transition uppercase">Logo Designing</h3>
+                </div>
+                <p class="text-gray-400 max-w-md my-4 md:my-0">Crafting minimalist and modern visual identities that define your professional brand.</p>
+                <i class="fa-solid fa-bezier-curve text-2xl text-purple"></i>
+            </div>
+            <div class="service-row group p-10 flex flex-wrap md:flex-nowrap items-center justify-between cursor-pointer transition">
+                <div class="flex items-center gap-6">
+                    <span class="text-2xl font-bold text-purple">02</span>
+                    <h3 class="text-3xl font-bold group-hover:text-purple transition uppercase">Poster Design</h3>
+                </div>
+                <p class="text-gray-400 max-w-md my-4 md:my-0">High-impact social media graphics and marketing collateral for business growth.</p>
+                <i class="fa-solid fa-file-invoice text-2xl text-purple"></i>
+            </div>
+            <div class="service-row group p-10 flex flex-wrap md:flex-nowrap items-center justify-between cursor-pointer transition">
+                <div class="flex items-center gap-6">
+                    <span class="text-2xl font-bold text-purple">03</span>
+                    <h3 class="text-3xl font-bold group-hover:text-purple transition uppercase">Video Editing</h3>
+                </div>
+                <p class="text-gray-400 max-w-md my-4 md:my-0">Professional cinematic storytelling, color grading, and dynamic content editing.</p>
+                <i class="fa-solid fa-film text-2xl text-purple"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="py-24 bg-card/20">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20">
+            <div>
+                <h3 class="text-3xl font-bold mb-10 flex items-center gap-4"><i class="fa-solid fa-briefcase text-purple"></i> My Experience</h3>
+                <div class="space-y-6">
+                    <div class="bg-card p-8 rounded-2xl border border-border/50 group hover:border-purple transition duration-500">
+                        <span class="text-purple font-bold mb-2 block">2025 - 2026</span>
+                        <h4 class="text-xl font-bold group-hover:text-purple transition uppercase">TEXE APRELS</h4>
+                        <p class="text-gray-500 uppercase text-xs">THRISSUR, KERALA</p>
+                    </div>
+                    <div class="bg-card p-8 rounded-2xl border border-border/50 group hover:border-purple transition duration-500">
+                        <span class="text-purple font-bold mb-2 block">2024 - 2025</span>
+                        <h4 class="text-xl font-bold group-hover:text-purple transition uppercase">MV CART</h4>
+                        <p class="text-gray-500 uppercase text-xs">KOZHIKODE, KERALA</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-3xl font-bold mb-10 flex items-center gap-4"><i class="fa-solid fa-graduation-cap text-purple"></i> My Education</h3>
+                <div class="space-y-6">
+                    <div class="bg-card p-8 rounded-2xl border border-border/50 group hover:border-purple transition duration-500">
+                        <span class="text-purple font-bold mb-2 block">2025</span>
+                        <h4 class="text-xl font-bold group-hover:text-purple transition uppercase tracking-widest">Video Editing Professional</h4>
+                        <p class="text-gray-500 uppercase text-xs">SMART MEDIA ACADEMY</p>
+                    </div>
+                    <div class="bg-card p-8 rounded-2xl border border-border/50 group hover:border-purple transition duration-500">
+                        <span class="text-purple font-bold mb-2 block">2024 - 2025</span>
+                        <h4 class="text-xl font-bold group-hover:text-purple transition uppercase tracking-widest">Graphic Design Specialist</h4>
+                        <p class="text-gray-500 uppercase text-xs">SMART MEDIA ACADEMY</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-24 px-6 max-w-7xl mx-auto text-center">
+        <h2 class="text-4xl font-extrabold mb-16 gradient-text">Creative Toolbox</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
+            <div class="skill-card bg-card p-10 rounded-3xl border border-border/50 flex flex-col items-center">
+                <i class="fa-solid fa-palette text-5xl mb-6 text-purple"></i>
+                <p class="text-gray-500 text-[10px] font-bold tracking-widest uppercase">Photoshop</p>
+            </div>
+            <div class="skill-card bg-card p-10 rounded-3xl border border-border/50 flex flex-col items-center">
+                <i class="fa-solid fa-pen-nib text-5xl mb-6 text-purple"></i>
+                <p class="text-gray-500 text-[10px] font-bold tracking-widest uppercase">Illustrator</p>
+            </div>
+            <div class="skill-card bg-card p-10 rounded-3xl border border-border/50 flex flex-col items-center">
+                <i class="fa-solid fa-book-open text-5xl mb-6 text-purple"></i>
+                <p class="text-gray-500 text-[10px] font-bold tracking-widest uppercase">InDesign</p>
+            </div>
+            <div class="skill-card bg-card p-10 rounded-3xl border border-border/50 flex flex-col items-center">
+                <i class="fa-solid fa-bezier-curve text-5xl mb-6 text-purple"></i>
+                <p class="text-gray-500 text-[10px] font-bold tracking-widest uppercase">CorelDraw</p>
+            </div>
+            <div class="skill-card bg-card p-10 rounded-3xl border border-border/50 flex flex-col items-center">
+                <i class="fa-solid fa-wand-magic-sparkles text-5xl mb-6 text-purple"></i>
+                <p class="text-gray-500 text-[10px] font-bold tracking-widest uppercase">After Effects</p>
+            </div>
+            <div class="skill-card bg-card p-10 rounded-3xl border border-border/50 flex flex-col items-center">
+                <i class="fa-solid fa-film text-5xl mb-6 text-purple"></i>
+                <p class="text-gray-500 text-[10px] font-bold tracking-widest uppercase">Premiere Pro</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+   <section id="contact" class="py-24 px-6">
+        <div class="max-w-5xl mx-auto grid lg:grid-cols-2 gap-20 bg-card p-8 md:p-16 rounded-[4rem] border border-border shadow-2xl">
+            <div>
+                <h2 class="text-5xl font-extrabold mb-4 gradient-text">Start a Project</h2>
+                <p class="text-gray-400 mb-12">I design high-end visuals and build brands. Send me your details below, and the project brief will reach my WhatsApp immediately.</p>
+                
+                <div class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <input type="text" id="name" placeholder="Your Name" class="bg-dark border border-border p-5 rounded-2xl focus:border-purple outline-none transition w-full">
+                        <!-- REPLACED EMAIL WITH CONTACT NUMBER -->
+                        <input type="tel" id="client_phone" placeholder="Your Contact Number" class="bg-dark border border-border p-5 rounded-2xl focus:border-purple outline-none transition w-full">
+                    </div>
+                    <select id="service" class="bg-dark border border-border p-5 rounded-2xl focus:border-purple outline-none transition w-full appearance-none text-gray-400">
+                        <option value="">Select Service Needed</option>
+                        <option value="Graphic Design">Graphic Design</option>
+                        <option value="Branding">Logo Branding</option>
+                        <option value="Video Editing">Video Editing</option>
+                        <option value="Full Project">Full Digital Pack</option>
+                    </select>
+                    <textarea id="message" rows="4" placeholder="Briefly describe your requirements..." class="bg-dark border border-border p-5 rounded-2xl focus:border-purple outline-none transition w-full"></textarea>
+                    
+                    <!-- BUTTON TRIGGER -->
+                    <button onclick="sendToWhatsapp()" class="bg-purple text-white px-10 py-5 rounded-2xl font-bold uppercase tracking-widest hover:scale-[1.02] active:scale-95 transition w-full shadow-xl shadow-purple/20 flex items-center justify-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i> Send
+                    </button>
+                </div>
+            </div>
+			
+            <div class="flex flex-col justify-center space-y-12">
+                <div class="flex items-center gap-6">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple to-border rounded-full flex items-center justify-center text-2xl shadow-lg shadow-purple/10"><i class="fa-solid fa-phone"></i></div>
+                    <div><p class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-1">Call Rizwan</p><h4 class="text-xl font-bold">+91 9895187348</h4></div>
+                </div>
+				 <div class="flex items-center gap-6">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple to-border rounded-full flex items-center justify-center text-2xl shadow-lg shadow-purple/10"><i class="fa-solid fa-envelope"></i></div>
+                    <div><p class="text-gray-500 text-sm">Official Email</p><h4 class="text-xl font-bold">riswandesign@mail.com</h4></div>
+                </div>
+                <div class="flex items-center gap-6">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple to-border rounded-full flex items-center justify-center text-2xl shadow-lg shadow-purple/10"><i class="fa-solid fa-location-dot"></i></div>
+                    <div><p class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-1">Current Base</p><h4 class="text-xl font-bold uppercase tracking-tight">THRISSUR, KERALA</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-border/20 text-center">
+        <div class="text-2xl font-bold flex items-center justify-center gap-2 mb-4">
+            <span class="w-10 h-10 bg-purple rounded-full flex items-center justify-center text-white font-black">R</span>
+            <span class="tracking-widest uppercase">Riswan Design</span>
+        </div>
+        <p class="text-gray-600 text-xs tracking-[5px] uppercase font-bold">© 2026 Crafted with Passion</p>
+    </footer>
+
+    <!-- JavaScript Functions -->
+    <script>
+        function sendToWhatsapp() {
+            // Get form values
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('client_phone').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+
+            // Simple validation check
+            if (!name || !phone || !service) {
+                alert("Please provide your Name, Phone and choose a Service!");
+                return;
+            }
+
+            // Create pre-formatted message
+            const fullMessage = `👋 Hi Rizwan!\n\nI visited your portfolio and I'm interested in working with you.\n\n Name: ${name}\n My Phone: ${phone}\n Service: ${service}\n Requirements: ${message || "I'd like to discuss the project with you."}`;
+
+            // Generate WhatsApp Link
+            const waNumber = "919895187348"; // India Country Code
+            const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(fullMessage)}`;
+
+            // Open in new tab
+            window.open(waUrl, '_blank');
+        }
+
+        // Animation script (Intersection Observer)
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section, .skill-card, .service-row').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(40px)';
+            el.style.transition = 'all 1s cubic-bezier(0.22, 1, 0.36, 1)';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
